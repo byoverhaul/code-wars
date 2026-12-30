@@ -8,7 +8,7 @@ Daily kata solutions for sharpening problem-solving, algorithms, and language fu
 [![JavaScript](https://img.shields.io/badge/JavaScript-53_solutions-F7DF1E?logo=javascript&logoColor=000)](./javascript)
 [![Go](https://img.shields.io/badge/Go-2_solutions-00ADD8?logo=go&logoColor=white)](./go)
 
-[Explore the solutions](#repository-structure) · [Visit CodeWars](https://www.codewars.com/) · [GitHub profile](https://github.com/rifkifajarramadhani)
+[Explore the solutions](#repository-structure) · [Visit CodeWars](https://www.codewars.com/) · [GitHub profile](https://github.com/byoverhaul)
 
 </div>
 
